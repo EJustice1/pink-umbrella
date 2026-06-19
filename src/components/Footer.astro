@@ -1,0 +1,51 @@
+<footer class="footer">
+  <p class="disclaimer">
+    Purchases are completed on Amazon.com. We are not affiliated with Amazon.
+    Prices shown are approximate and may change on Amazon.
+  </p>
+  <nav class="legal" aria-label="Legal">
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+  </nav>
+  <p class="copyright">© {new Date().getFullYear()} Pink Umbrella</p>
+</footer>
+
+<style>
+  .footer {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 3rem 1.5rem 4rem;
+    text-align: center;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .disclaimer {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+    max-width: 50ch;
+    margin: 0 auto 1.5rem;
+    line-height: 1.55;
+  }
+
+  .legal {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .legal a {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    text-decoration: none;
+  }
+
+  .legal a:hover {
+    color: var(--color-accent-dark);
+  }
+
+  .copyright {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+  }
+</style>

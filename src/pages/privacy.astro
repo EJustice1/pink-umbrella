@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy — Pink Umbrella"
+  description="Privacy policy for Pink Umbrella."
+>
+  <Header />
+  <main class="legal-page">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: June 19, 2026</p>
+
+    <section>
+      <h2>Overview</h2>
+      <p>
+        Pink Umbrella is a curated catalog site. We do not collect personal
+        information, use analytics, or operate accounts or newsletters.
+      </p>
+    </section>
+
+    <section>
+      <h2>What we collect</h2>
+      <p>
+        Nothing directly. When you click "Buy on Amazon," you leave this site and
+        are subject to Amazon's privacy policy and terms.
+      </p>
+    </section>
+
+    <section>
+      <h2>Hosting</h2>
+      <p>
+        This site is hosted on Vercel. Vercel may process standard server logs
+        (such as IP address and browser type) as part of providing hosting
+        services. See
+        <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel's privacy policy</a>
+        for details.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, contact the site owner through the repository
+        associated with this project.
+      </p>
+    </section>
+
+    <a href="/" class="back-link">← Back to shop</a>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .legal-page {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .updated {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    margin-bottom: 2.5rem;
+  }
+
+  section {
+    margin-bottom: 2rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  p {
+    color: var(--color-text-muted);
+    line-height: 1.65;
+  }
+
+  a {
+    color: var(--color-accent-dark);
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-top: 2rem;
+    font-size: 0.875rem;
+    text-decoration: none;
+    color: var(--color-text-muted);
+  }
+
+  .back-link:hover {
+    color: var(--color-accent-dark);
+  }
+</style>

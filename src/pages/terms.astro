@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="Terms of Use — Pink Umbrella"
+  description="Terms of use for Pink Umbrella."
+>
+  <Header />
+  <main class="legal-page">
+    <h1>Terms of Use</h1>
+    <p class="updated">Last updated: June 19, 2026</p>
+
+    <section>
+      <h2>What this site is</h2>
+      <p>
+        Pink Umbrella is an editorial catalog of pink umbrellas available on
+        Amazon.com. We curate and link to products; we do not sell, ship, or
+        fulfill orders ourselves.
+      </p>
+    </section>
+
+    <section>
+      <h2>Amazon purchases</h2>
+      <p>
+        All purchases are completed on Amazon.com. Amazon handles payment,
+        shipping, returns, and customer service. We are not affiliated with
+        Amazon. Product availability, pricing, and descriptions on Amazon may
+        differ from what is shown here.
+      </p>
+    </section>
+
+    <section>
+      <h2>Accuracy</h2>
+      <p>
+        We aim to keep product information current, but prices, ratings, and
+        availability change. Verify details on Amazon before purchasing.
+      </p>
+    </section>
+
+    <section>
+      <h2>Disclaimer</h2>
+      <p>
+        This site is provided as-is for informational purposes. We make no
+        warranties about product quality or suitability. Use your own judgment
+        when buying.
+      </p>
+    </section>
+
+    <a href="/" class="back-link">← Back to shop</a>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .legal-page {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .updated {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    margin-bottom: 2.5rem;
+  }
+
+  section {
+    margin-bottom: 2rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  p {
+    color: var(--color-text-muted);
+    line-height: 1.65;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-top: 2rem;
+    font-size: 0.875rem;
+    text-decoration: none;
+    color: var(--color-text-muted);
+  }
+
+  .back-link:hover {
+    color: var(--color-accent-dark);
+  }
+</style>

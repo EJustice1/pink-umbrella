@@ -1,0 +1,65 @@
+<section class="hero">
+  <p class="eyebrow">Forecast: pink.</p>
+  <h1 class="headline">The only shop for pink umbrellas.</h1>
+  <p class="subline">
+    We looked at hundreds of umbrellas so you don't have to. Every pick is pink,
+    every link goes to Amazon.com — they ship it, we just have taste.
+  </p>
+  <a href="#collection" class="scroll-cue">
+    Browse the collection
+    <span aria-hidden="true">↓</span>
+  </a>
+</section>
+
+<style>
+  .hero {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 4rem 1.5rem 5rem;
+    text-align: center;
+  }
+
+  .eyebrow {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.125rem;
+    color: var(--color-accent-dark);
+    margin-bottom: 1rem;
+  }
+
+  .headline {
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    letter-spacing: -0.03em;
+    max-width: 18ch;
+    margin: 0 auto 1.25rem;
+  }
+
+  .subline {
+    font-size: 1.0625rem;
+    color: var(--color-text-muted);
+    max-width: 42ch;
+    margin: 0 auto 2.5rem;
+  }
+
+  .scroll-cue {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--color-text-muted);
+    transition: color 0.2s ease;
+  }
+
+  .scroll-cue:hover {
+    color: var(--color-accent-dark);
+  }
+
+  .scroll-cue span {
+    font-size: 1rem;
+    line-height: 1;
+  }
+</style>

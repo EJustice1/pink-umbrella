@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import ProductSection from '../components/ProductSection.astro';
+import Footer from '../components/Footer.astro';
+import { SECTIONS } from '../types/product';
+import { getProductsBySection } from '../lib/products';
+---
+
+<BaseLayout>
+  <Header />
+  <main>
+    <Hero />
+    <div id="collection">
+      {
+        SECTIONS.map((section) => (
+          <ProductSection
+            title={section.title}
+            subtitle={section.subtitle}
+            products={getProductsBySection(section.id)}
+          />
+        ))
+      }
+    </div>
+  </main>
+  <Footer />
+</BaseLayout>

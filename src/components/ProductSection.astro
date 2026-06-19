@@ -1,0 +1,63 @@
+---
+import ProductCard from './ProductCard.astro';
+import type { Product } from '../types/product';
+
+interface Props {
+  title: string;
+  subtitle: string;
+  products: Product[];
+}
+
+const { title, subtitle, products } = Astro.props;
+---
+
+{products.length > 0 && (
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">{title}</h2>
+      <p class="section-subtitle">{subtitle}</p>
+    </div>
+    <div class="grid">
+      {products.map((product) => (
+        <ProductCard product={product} />
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .section {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1.5rem var(--section-gap);
+  }
+
+  .section-header {
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+    color: var(--color-text-muted);
+    max-width: 40ch;
+    margin: 0 auto;
+  }
+
+  .grid {
+    display: grid;
+    gap: 2rem;
+  }
+
+  @media (min-width: 900px) {
+    .grid {
+      gap: 2.5rem;
+    }
+  }
+</style>

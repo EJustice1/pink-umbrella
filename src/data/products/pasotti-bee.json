@@ -1,0 +1,16 @@
+{
+  "id": "pasotti-bee",
+  "name": "Pasotti Luxury Bee Umbrella",
+  "section": "splurge",
+  "price": "$580",
+  "blurb": "Handmade in Italy with a Swarovski bee handle and pink canopy. The umbrella equivalent of a little black dress \u2014 except pink.",
+  "type": "Stick",
+  "details": [
+    "Made in Italy",
+    "Swarovski detail",
+    "Auto open"
+  ],
+  "rating": "4.4\u2605 on Amazon",
+  "image": "https://m.media-amazon.com/images/I/61gJ1YAxGZL._AC_SX679_.jpg",
+  "amazonUrl": "https://www.amazon.com/dp/B0869K29H8"
+}
